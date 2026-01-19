@@ -1,0 +1,312 @@
+
+/* ================================
+   Headings
+================================ */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.heading-1,
+.heading-2,
+.heading-3 {
+  font-family: var(--font-1);
+  font-weight: 400;
+}
+
+/* ================================
+   Responsive Text Styles (clamp)
+================================ */
+
+.heading-1 {
+  font-size: clamp(28px, 5vw, 48px);
+  line-height: 1.2;
+}
+
+.heading-2 {
+  font-size: clamp(24px, 4.5vw, 40px);
+  line-height: 1.1;
+}
+
+.heading-3 {
+  font-size: clamp(16px, 2.5vw, 18px);
+  line-height: 1.2;
+}
+
+.text-1 {
+  font-family: var(--font-primary);
+  font-size: clamp(16px, 2.5vw, 20px);
+  line-height: 1.4;
+}
+
+.text-2 {
+  font-family: var(--font-primary);
+  font-size: clamp(18px, 2.8vw, 22px);
+  line-height: 1.4;
+}
+
+.text-3 {
+  font-family: var(--font-primary);
+  font-size: clamp(20px, 3.2vw, 28px);
+  line-height: 1.4;
+}
+
+.text-4 {
+  font-family: var(--font-primary);
+  font-size: clamp(18px, 2.8vw, 22px);
+  line-height: 1.4;
+  letter-spacing: -0.02em;
+}
+
+.text-5 {
+  font-family: var(--font-primary);
+  font-size: clamp(14px, 2vw, 16px);
+  line-height: 1.4;
+}
+
+.text-6 {
+  font-family: var(--font-1);
+  font-size: clamp(16px, 2.5vw, 20px);
+  line-height: 1.4;
+}
+
+.text-7 {
+  font-family: var(--font-primary);
+  font-size: clamp(12px, 1.8vw, 14px);
+  line-height: 1.6;
+}
+
+.highlight{
+	background: linear-gradient(92.55deg, #015048 2.08%, #0EA99B 120.16%);
+	-webkit-background-clip: text;
+	background-clip: text;
+	-webkit-text-fill-color: transparent;
+	color: transparent;
+}
+
+.color-1{
+	color: var(--color-1);
+}
+
+/* ================================
+   Spacing
+================================ */
+.sm-tp{
+padding-top: 30px;
+}
+
+.sm-bp{
+padding-bottom: 30px;
+}
+
+.sm-pd-v{
+	padding: 60px 0;
+}
+.md-tp{
+	padding-top: 60px;
+}
+	
+.md-bp{
+	padding-bottom: 60px;
+}
+	
+.md-pd-v{
+	padding: 60px 0;
+}
+/* ================================
+   Flex Utilities
+================================ */
+
+/* Display */
+.d-flex {
+	display: flex;
+  }
+  
+  .d-inline-flex {
+	display: inline-flex;
+  }
+  
+  /* Direction */
+  .flex-row {
+	flex-direction: row;
+  }
+  
+  .flex-column {
+	flex-direction: column;
+  }
+  
+  .flex-row-reverse {
+	flex-direction: row-reverse;
+  }
+  
+  .flex-column-reverse {
+	flex-direction: column-reverse;
+  }
+  
+  /* Justify Content */
+  .justify-start {
+	justify-content: flex-start;
+  }
+  
+  .justify-center {
+	justify-content: center;
+  }
+  
+  .justify-end {
+	justify-content: flex-end;
+  }
+  
+  .justify-between {
+	justify-content: space-between;
+  }
+  
+  .justify-around {
+	justify-content: space-around;
+  }
+  
+  .justify-evenly {
+	justify-content: space-evenly;
+  }
+  
+  /* Align Items */
+  .align-start {
+	align-items: flex-start;
+  }
+  
+  .align-center {
+	align-items: center;
+  }
+  
+  .align-end {
+	align-items: flex-end;
+  }
+  
+  .align-stretch {
+	align-items: stretch;
+  }
+  
+  .align-baseline {
+	align-items: baseline;
+  }
+  
+  /* Align Content (multi-row) */
+  .align-content-start {
+	align-content: flex-start;
+  }
+  
+  .align-content-center {
+	align-content: center;
+  }
+  
+  .align-content-end {
+	align-content: flex-end;
+  }
+  
+  .align-content-between {
+	align-content: space-between;
+  }
+  
+  /* Wrap */
+  .flex-wrap {
+	flex-wrap: wrap;
+  }
+  
+  .flex-nowrap {
+	flex-wrap: nowrap;
+  }
+  
+  .flex-wrap-reverse {
+	flex-wrap: wrap-reverse;
+  }
+  
+  /* Gap */
+  .gap-8 {
+	gap: 8px;
+  }
+  
+  .gap-12 {
+	gap: 12px;
+  }
+  
+  .gap-16 {
+	gap: 16px;
+  }
+  
+  .gap-24 {
+	gap: 24px;
+  }
+
+/* ================================
+   Text Align
+================================ */
+.tac{
+	text-align: center;
+}
+
+.opcty-7{
+	opacity: 0.7;
+}
+  
+
+/* ================================
+   Links
+================================ */
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+a:hover {
+  opacity: 0.8;
+}
+
+/* ================================
+   Images & Media
+================================ */
+img,
+svg,
+video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ================================
+   Lists
+================================ */
+ul,
+ol {
+  list-style: none;
+}
+
+/* ================================
+   Buttons & Inputs
+================================ */
+.primary-btn {
+	background-color: var(--white);
+	color: var(--color-1);
+	padding: 12px 24px;
+	border-radius: 8px;
+	transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  
+  .primary-btn:hover {
+	background-color: var(--color-1);
+	color: var(--white);
+  }
+  
+  .secondary-btn {
+	background-color: var(--color-1);
+	color: var(--white);
+	padding: 12px 24px;
+	border-radius: 8px;
+	border: 1px solid var(--color-1);
+	transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  
+  .secondary-btn:hover {
+	background-color: var(--white);
+	color: var(--color-1);
+  }

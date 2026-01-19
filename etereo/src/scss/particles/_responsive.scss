@@ -1,0 +1,129 @@
+@media (max-width: 768px) {
+    .flex-column-md{
+      flex-direction: column;
+    }
+    .flex-wrap-md{
+      flex-wrap: wrap;
+    }
+    .primary-btn, .secondary-btn{
+      width: 100%;
+    }
+    .menu-icon{
+      display: none;
+    }
+    .hero-banner{
+      height: 100vh;
+    }
+    .resort-images img{
+      width: 100%;
+      height: auto;
+    }
+    .tab-container {
+      display: flex;
+      overflow-x: auto;
+      gap: 12px;
+      flex-wrap: nowrap;   
+      padding-left: 8px;
+      justify-content: flex-start;
+    }
+  
+    .tab-container {
+      overflow-x: auto;
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    
+    .tab-container::-webkit-scrollbar {
+      display: none;
+    }
+  
+    .tab {
+      flex-shrink: 0;
+      width: 180px;
+    }
+    
+    .main-content, .designed-heading p{
+      max-width: 100%;
+    }
+    .scenery-sec-heading{
+      max-width: 100%;
+      padding-bottom: 20px;
+    }
+    .card-content{
+      padding-bottom: 20px;
+    }
+    .rooms-sec-heading{
+      max-width: 100%;
+    }
+    .rooms-container-head{
+      max-width: 100%;
+    }
+    .room-scroll .scroll-img-container{
+      max-width: 90%;
+    }
+    .other-rooms-container .tag-glosy,
+    .room-scroll .scroll-img-container .tag-glosy{
+      padding: 4px;
+    }
+    .other-rooms-container .tag-glosy span,
+    .room-scroll .scroll-img-container .tag-glosy span{
+      font-size: 14px;
+    }
+    .other-rooms-container{
+      grid-template-columns: repeat(1, 1fr);
+    }
+    .etereo-sec-content{
+      grid-template-columns: repeat(1, 1fr);
+    }
+    .amenities-services-box{
+      width: 100%;
+    }
+    .amenities-services{
+      grid-template-columns: repeat(2, 2fr);
+      column-gap: 20px;
+      row-gap: 20px;
+    }
+    .define-etereo-sec{
+      display: flex;
+      justify-content: center;
+    }
+    .define-etereo-container{
+      flex-direction: column;
+      max-width: 90%;
+    }
+    .define-content{
+      max-width: 100%;
+    }
+    .define-etereo-sec{
+      padding-bottom: 20px
+    }
+    .experience-container-content{
+      max-width: 100%;
+    }
+    .btns-container{
+      flex-direction: column;
+    }
+  
+    .footer-wrap, .footer-left{
+      grid-template-columns: repeat(1, 1fr);
+    }
+    .footer-links-container-wrap, .footer-right{
+      padding-top: 40px;
+    }
+    .footer-links-container-wrap{
+      display: grid;
+      grid-template-columns: repeat(2, 2fr);
+    }
+    .subscribe-form .tag-glosy{
+      width: 100%;
+    }
+    .subscribe-form button{
+      margin-left: 0;
+      margin-top: 20px;
+    }
+    .footer-row-last{
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 20px;
+    }
+  }
